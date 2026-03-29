@@ -1,0 +1,19 @@
+# Environment / secrets — NEVER commit these
+.env
+frontend/.env
+frontend/.env.production
+
+# Java build output
+backend/target/
+
+# Node
+frontend/node_modules/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
