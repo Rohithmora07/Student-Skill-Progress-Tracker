@@ -29,8 +29,11 @@ public class StudentService {
         existing.setName(updated.getName());
         existing.setRole(updated.getRole());
         existing.setSkills(updated.getSkills());
-        existing.setStatus(updated.getStatus());
         existing.setEmail(updated.getEmail());
+        existing.setSkillScore(updated.getSkillScore());
+        existing.setProjectCount(updated.getProjectCount());
+        existing.setProblemSolvingScore(updated.getProblemSolvingScore());
+        existing.setLogicalScore(updated.getLogicalScore());
         return repo.save(existing);
     }
 

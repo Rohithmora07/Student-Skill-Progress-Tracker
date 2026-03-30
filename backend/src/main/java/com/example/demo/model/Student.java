@@ -14,8 +14,15 @@ public class Student {
     private String name;
     private String role;      // student / intern
     private String skills;    // e.g. "Java, React, SQL"
-    private String status;    // Active / Learning / Placed
+    private String status;    // Active / Learning / Placed (AUTO-CALCULATED)
     private String email;
+    
+    // Measurable Metrics for AI Classification (all 0-100 scale)
+    private Integer skillScore;           // Technical skill proficiency (0-100)
+    private Integer projectCount;         // Number of completed projects (0-100, where 100 = 10+ projects)
+    private Integer problemSolvingScore;  // Problem-solving ability (0-100)
+    private Integer logicalScore;         // Logical thinking capacity (0-100)
+    
     private LocalDateTime lastUpdated;
 
     @PrePersist
@@ -44,4 +51,16 @@ public class Student {
 
     public LocalDateTime getLastUpdated() { return lastUpdated; }
     public void setLastUpdated(LocalDateTime lastUpdated) { this.lastUpdated = lastUpdated; }
+
+    public Integer getSkillScore() { return skillScore != null ? skillScore : 0; }
+    public void setSkillScore(Integer skillScore) { this.skillScore = skillScore; }
+
+    public Integer getProjectCount() { return projectCount != null ? projectCount : 0; }
+    public void setProjectCount(Integer projectCount) { this.projectCount = projectCount; }
+
+    public Integer getProblemSolvingScore() { return problemSolvingScore != null ? problemSolvingScore : 0; }
+    public void setProblemSolvingScore(Integer problemSolvingScore) { this.problemSolvingScore = problemSolvingScore; }
+
+    public Integer getLogicalScore() { return logicalScore != null ? logicalScore : 0; }
+    public void setLogicalScore(Integer logicalScore) { this.logicalScore = logicalScore; }
 }
